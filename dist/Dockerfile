@@ -1,4 +1,4 @@
-FROM tomcat:11.0.10-jdk21
+FROM tomcat:9.0.108-jdk17
 
 # Xoá app mặc định
 RUN rm -rf /usr/local/tomcat/webapps/*
